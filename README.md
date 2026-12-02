@@ -17,6 +17,8 @@ Joseph Bolle is an independent researcher in Fenton, Missouri. The public physic
 - Researcher page: https://muse.ai/s/researcher-page-xyxi6xpxg0q6f9g/Pun0q-2syetidiDebNEPpoLdsUUaMtOjnmYcmFxa-aE
 - Main paper: https://zenodo.org/records/24525538
 - Boundary Correction Test: https://zenodo.org/records/24760586
+- Code and tests: https://github.com/malahydeal/superfluid-bubble-python-tests
+- One-page summary: https://github.com/malahydeal/superfluid-bubble-python-tests/blob/main/SUMMARY.md
 
 ## 🎨 By the numbers
 
