@@ -15,6 +15,7 @@ My novel series, starting with **Hollow: Part One of the Unwoven Saga** — publ
 Joseph Bolle is an independent researcher in Fenton, Missouri. The public physics work is the Superfluid Bubble Universe framework.
 
 - Researcher page: https://muse.ai/s/researcher-page-xyxi6xpxg0q6f9g/Pun0q-2syetidiDebNEPpoLdsUUaMtOjnmYcmFxa-aE
+- ORCID: https://orcid.org/0009-0005-0880-4702
 - Main paper: https://zenodo.org/records/24525538
 - Boundary Correction Test: https://zenodo.org/records/24760586
 - Code and tests: https://github.com/malahydeal/superfluid-bubble-python-tests
